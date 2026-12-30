@@ -120,7 +120,8 @@ HERMES_BIN=$PWD/scripts/fake_hermes.sh .venv/bin/python -m pytest tests/ -v
 
 ## 📄 版权与许可
 
-- 本项目代码：MIT License（见 [LICENSE](LICENSE)）
+- 本项目自有代码与文档：采用 [MIT + NO CLAUDE License（MITNC-1.0）](LICENSE)，`LicenseRef-MITNC-1.0`，属于源码可用（source-available）许可；第 2 节排除 Anthropic 及相关 Claude 系统和用途。
+- 本次许可变更不追溯撤销已经分发版本的 MIT 授权。该许可只覆盖本项目有权许可的材料，不转授理想官方服务、协议、商标或其他第三方材料的权利，第三方依赖仍适用各自的许可。上述官方服务使用与实验合规要求不变。
 - 本项目与理想汽车、Hermes Agent 无任何隶属关系；提及的产品名与商标归各自所有者所有
 - 协议逆向仅用于互操作研究
 
